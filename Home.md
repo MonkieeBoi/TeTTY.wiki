@@ -2,7 +2,7 @@
 
 Config files can be at either `$XDG_CONFIG_HOME/tetty/config.ini` or `$HOME/.config/tetty/config.ini`. 
 
-Default settings are built into the program however if they where to be made into a `config.ini` it would look like so. You do not need every option to be defined for the config to be valid. Errors in the config file are silently ignored (sorry im lazy).
+Default settings are built in, however if they where to be made into a `config.ini` it would look like so. You do not need every option to be defined for the config to be valid. Errors in the config file are silently ignored (sorry im lazy).
 
 ```ini
 [handling]
