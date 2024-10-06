@@ -60,6 +60,6 @@ Sadly not every terminal supports this protocol and thus comes the final input m
 # Okay but what do the numbers mean?
 Under [extkeys] the numbers are simply the decimal lowercase unicode keycodes. The more special keycodes can be found [here](https://sw.kovidgoyal.net/kitty/keyboard-protocol/#functional-key-definitions). Arrow keys are treated as exceptions and use 259, 258, 260, 261 for up, down, left and right.
 
-With [scan] the number is just the keypress scancode which can be found using `scankey -s`.
+With [scan] the number is just the decimal keypress scancode which can be found using `scankey -s`.
 
-Using [norm] the number is just the ascii character's number. Arrows send a sequence of characters which normally would't be recognised under this input method however in the sequences for up, down, left and right are the characters A, B, D, C (yes in that order) which can be used instead.
+Using [norm] the number is just the ascii character's decimal reprentation. Arrows send a sequence of characters which normally would't be recognised under this input method however in the sequences for up, down, left and right are the characters A, B, D, C (yes in that order) which can be used instead.
