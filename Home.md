@@ -64,4 +64,4 @@ With [scan] the number is just the decimal keypress scancode which can be found 
 
 Using [norm] the number is just the ascii character's decimal reprentation. Arrows send a sequence of characters which normally would't be recognised under this input method however in the sequences for up, down, left and right are the characters A, B, D, C (yes in that order) which can be used instead.
 
-The default input method used is extkeys which if not supported fallsback to scan which if also not supported fallsbacks to norm.
+The default input method used is extkeys which, if not supported falls back to scan which, if also not supported falls backs to norm.
