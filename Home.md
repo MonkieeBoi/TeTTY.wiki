@@ -2,7 +2,7 @@
 
 Config files can be at either `$XDG_CONFIG_HOME/tetty/config.ini` or `$HOME/.config/tetty/config.ini`. 
 
-Default settings are built in, however if they were to be made into a `config.ini` it would look like below. You do not need every option to be defined for the config to be valid. Errors in the config file are silently ignored (sorry im lazy).
+Default settings are built in, however if they were to be made into a `config.ini` it would look like below. You do not need every option to be defined for the config to be valid. Errors in the config file are silently ignored (sorry im lazy). Going in order in human readable format the default keybinds would translate to left arrow, right arrow, down arrow, space, a, s, d, shift (z in norm input), r and q.
 
 ```ini
 [handling]
