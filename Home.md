@@ -52,7 +52,7 @@ Getting keyup and keydown events is crucial for making TeTTY actually playable, 
 
 In a tty it is simple to just read the scancodes like `showkey -s` does. This however, doesn't work outside the tty unless you give it root access (don't) which I find (sometimes?) crashes my compositor for whatever reason.
 
-Luckily kitty created a new [keyboard protocol](https://sw.kovidgoyal.net/kitty/keyboard-protocol/) which I couldn't tell if it had a real name and ended up calling the extended keyboard protocl or extkey for short. This enables proper input for supported terminals.
+Luckily kitty created a new [keyboard protocol](https://sw.kovidgoyal.net/kitty/keyboard-protocol/) which I can't find a formal name for and ended up calling the extended keyboard protocol or extkey for short. This enables better input parsing for supported terminals.
 
 Sadly not every terminal supports this protocol and thus comes the final input method, reading the text that is typed. This mostly exists as a catchall and no-one sane should be seriously trying the play the game with this method.
 
