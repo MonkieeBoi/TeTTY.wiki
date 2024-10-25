@@ -57,7 +57,7 @@ Luckily kitty created a new [keyboard protocol](https://sw.kovidgoyal.net/kitty/
 Sadly not every terminal supports this protocol and thus comes the final input method, reading the text that is typed. This mostly exists as a catchall and no-one sane should be seriously trying the play the game with this method.
 
 # Okay but what do the numbers mean?
-Under [extkeys] the numbers are simply the decimal lowercase unicode keycodes. The more special keycodes can be found [here](https://sw.kovidgoyal.net/kitty/keyboard-protocol/#functional-key-definitions). Arrow keys are treated as exceptions and use 259, 258, 260, 261 for up, down, left and right.
+Under [extkeys] the numbers are simply the decimal lowercase unicode keycodes. The more special keycodes can be found [here](https://sw.kovidgoyal.net/kitty/keyboard-protocol/#functional-key-definitions). Arrow keys are treated as exceptions and use 259, 258, 260, 261 for up, down, left and right. Use `echo -e '\e[>11u' 1>&2  && read && read` (be prepared to force quit the terminal it will not be usable after this) in a compatible terminal and read the number after the ^[[ after pressing the desired key to get that key's number.
 
 With [scan] the number is just the decimal keydown scancode which can be found using `scankey -s`.
 
